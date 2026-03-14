@@ -1,0 +1,13 @@
+# User config (contains HA token — never commit)
+config.js
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
